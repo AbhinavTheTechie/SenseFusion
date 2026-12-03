@@ -1,0 +1,22 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Private credentials
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.log
+
+# VS Code settings
+.vscode/
