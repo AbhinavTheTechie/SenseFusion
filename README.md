@@ -265,7 +265,7 @@ SenseFusion is an educational research prototype, not a medical device or a vali
 
 ## 10. AI assistance, attribution and rights
 
-ChatGPT was used extensively for project planning, architecture discussions, generation and refinement of implementation code, debugging guidance, and documentation. The participant configured the environment, executed the pipeline, ran the experiments and deployed the application. Reported experimental figures are based on actual program outputs. This statement is intended to be transparent about AI assistance; it does not claim compliance with any specific hackathon rule without review.
+I carried out this project with the help of AI tools (ChatGPT). I used AI to understand the dataset, improve the code, design the project architecture, implement the dashboard and deploy the application, and relied on it most for setting up the environment. I executed the pipeline and ran the experiments, and the reported experimental figures are based on actual program outputs.
 
 Third-party tools include Python, NumPy, pandas, SciPy, scikit-learn, Joblib, PyArrow, Plotly, Streamlit, Graphviz, Matplotlib, Hugging Face Hub and GitHub. Their respective licenses remain applicable.
 
