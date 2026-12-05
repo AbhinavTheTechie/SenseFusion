@@ -1,0 +1,481 @@
+activity,activity_name,scenario,second,clean_prediction,baseline_prediction,sensefusion_prediction,sensefusion_model_score
+1,Standing,wrist_dropout,2,7,2,7,0.43248763588388184
+1,Standing,wrist_dropout,3,2,2,7,0.45156935154820815
+1,Standing,wrist_dropout,4,2,2,7,0.41771678991492617
+1,Standing,wrist_dropout,5,2,2,2,0.543076399029739
+1,Standing,wrist_dropout,6,2,2,7,0.4599026848815415
+1,Standing,wrist_dropout,7,2,2,7,0.41966803361115457
+1,Standing,wrist_dropout,8,2,2,7,0.42415430255054853
+1,Standing,wrist_dropout,9,2,2,7,0.43666597388574924
+1,Standing,wrist_dropout,10,2,2,2,0.5114758024003874
+1,Standing,wrist_dropout,11,2,2,2,0.42814246906705405
+1,Standing,ankle_stuck,2,7,7,7,0.2807726498990667
+1,Standing,ankle_stuck,3,2,2,2,0.4931651846857777
+1,Standing,ankle_stuck,4,2,2,2,0.5262768666559833
+1,Standing,ankle_stuck,5,2,2,2,0.5179128510682567
+1,Standing,ankle_stuck,6,2,2,2,0.5113732397080175
+1,Standing,ankle_stuck,7,2,2,2,0.5179128510682567
+1,Standing,ankle_stuck,8,2,2,2,0.5138507638819951
+1,Standing,ankle_stuck,9,2,2,2,0.49897781918842266
+1,Standing,ankle_stuck,10,2,2,2,0.5098318513524444
+1,Standing,ankle_stuck,11,2,2,2,0.4832226422424096
+1,Standing,chest_noise,2,7,1,1,0.338712669891048
+1,Standing,chest_noise,3,2,1,1,0.5802749306359447
+1,Standing,chest_noise,4,2,1,1,0.5692816287280443
+1,Standing,chest_noise,5,2,1,1,0.5817077315020326
+1,Standing,chest_noise,6,2,1,1,0.5817077315020326
+1,Standing,chest_noise,7,2,1,1,0.5817077315020326
+1,Standing,chest_noise,8,2,1,1,0.5817077315020326
+1,Standing,chest_noise,9,2,1,1,0.590041064835366
+1,Standing,chest_noise,10,2,1,1,0.5969415973026114
+1,Standing,chest_noise,11,2,1,1,0.5859462269322412
+1,Standing,dual_dropout,2,7,2,2,0.7391941655545925
+1,Standing,dual_dropout,3,2,2,2,0.7517680627806044
+1,Standing,dual_dropout,4,2,2,2,0.7601013961139377
+1,Standing,dual_dropout,5,2,2,2,0.7292301839927258
+1,Standing,dual_dropout,6,2,2,2,0.7767680627806044
+1,Standing,dual_dropout,7,2,2,2,0.7391941655545925
+1,Standing,dual_dropout,8,2,2,2,0.7517680627806044
+1,Standing,dual_dropout,9,2,2,2,0.7333229534333806
+1,Standing,dual_dropout,10,2,2,2,0.7267680627806044
+1,Standing,dual_dropout,11,2,2,2,0.7475274988879259
+2,Sitting,wrist_dropout,2,2,2,2,0.6358330406195967
+2,Sitting,wrist_dropout,3,2,2,2,0.6218974663899048
+2,Sitting,wrist_dropout,4,2,2,2,0.6484937385075672
+2,Sitting,wrist_dropout,5,2,2,2,0.6147298454555208
+2,Sitting,wrist_dropout,6,2,2,2,0.5949095293777568
+2,Sitting,wrist_dropout,7,2,2,2,0.6358330406195967
+2,Sitting,wrist_dropout,8,2,2,2,0.6358330406195967
+2,Sitting,wrist_dropout,9,2,2,2,0.6274997072862634
+2,Sitting,wrist_dropout,10,2,2,2,0.6524997072862634
+2,Sitting,wrist_dropout,11,2,2,2,0.6274997072862634
+2,Sitting,ankle_stuck,2,2,2,2,0.8195338458902004
+2,Sitting,ankle_stuck,3,2,2,2,0.8195338458902004
+2,Sitting,ankle_stuck,4,2,2,2,0.8195338458902004
+2,Sitting,ankle_stuck,5,2,2,2,0.8160766152397689
+2,Sitting,ankle_stuck,6,2,2,2,0.8160766152397689
+2,Sitting,ankle_stuck,7,2,2,2,0.8202714731558718
+2,Sitting,ankle_stuck,8,2,2,2,0.8202714731558718
+2,Sitting,ankle_stuck,9,2,2,2,0.8195338458902004
+2,Sitting,ankle_stuck,10,2,2,2,0.8195338458902004
+2,Sitting,ankle_stuck,11,2,2,2,0.811276900787836
+2,Sitting,chest_noise,2,2,2,2,0.912360498932205
+2,Sitting,chest_noise,3,2,2,2,0.9108183906116041
+2,Sitting,chest_noise,4,2,2,2,0.9124146627292665
+2,Sitting,chest_noise,5,2,2,2,0.9040271655988718
+2,Sitting,chest_noise,6,2,2,2,0.8881036543570318
+2,Sitting,chest_noise,7,2,2,2,0.912360498932205
+2,Sitting,chest_noise,8,2,2,2,0.912360498932205
+2,Sitting,chest_noise,9,2,2,2,0.912360498932205
+2,Sitting,chest_noise,10,2,2,2,0.912360498932205
+2,Sitting,chest_noise,11,2,2,2,0.912360498932205
+2,Sitting,dual_dropout,2,2,2,2,0.8209848364575454
+2,Sitting,dual_dropout,3,2,2,2,0.8111266803700433
+2,Sitting,dual_dropout,4,2,2,2,0.8296630297414644
+2,Sitting,dual_dropout,5,2,2,2,0.8040447592037868
+2,Sitting,dual_dropout,6,2,2,2,0.8219403451944234
+2,Sitting,dual_dropout,7,2,2,2,0.8336689985201604
+2,Sitting,dual_dropout,8,2,2,2,0.8209848364575454
+2,Sitting,dual_dropout,9,2,2,2,0.8336689985201604
+2,Sitting,dual_dropout,10,2,2,2,0.8123780925371201
+2,Sitting,dual_dropout,11,2,2,2,0.8420023318534937
+3,Lying down,wrist_dropout,2,3,3,3,0.9916666666666667
+3,Lying down,wrist_dropout,3,3,3,3,0.9916666666666667
+3,Lying down,wrist_dropout,4,3,3,3,0.9916666666666667
+3,Lying down,wrist_dropout,5,3,3,3,0.9916666666666667
+3,Lying down,wrist_dropout,6,3,3,3,0.9916666666666667
+3,Lying down,wrist_dropout,7,3,3,3,0.9916666666666667
+3,Lying down,wrist_dropout,8,3,3,3,0.9916666666666667
+3,Lying down,wrist_dropout,9,3,3,3,0.9916666666666667
+3,Lying down,wrist_dropout,10,3,3,3,0.9916666666666667
+3,Lying down,wrist_dropout,11,3,3,3,0.9916666666666667
+3,Lying down,ankle_stuck,2,3,2,3,0.9833333333333333
+3,Lying down,ankle_stuck,3,3,2,3,0.9833333333333333
+3,Lying down,ankle_stuck,4,3,2,3,0.9833333333333333
+3,Lying down,ankle_stuck,5,3,2,3,0.9778787878787879
+3,Lying down,ankle_stuck,6,3,2,3,0.9778787878787879
+3,Lying down,ankle_stuck,7,3,2,3,0.9833333333333333
+3,Lying down,ankle_stuck,8,3,2,3,0.9833333333333333
+3,Lying down,ankle_stuck,9,3,2,3,0.9833333333333333
+3,Lying down,ankle_stuck,10,3,2,3,0.9833333333333333
+3,Lying down,ankle_stuck,11,3,2,3,0.9833333333333333
+3,Lying down,chest_noise,2,3,3,3,0.975
+3,Lying down,chest_noise,3,3,3,3,0.975
+3,Lying down,chest_noise,4,3,3,3,0.975
+3,Lying down,chest_noise,5,3,3,3,0.975
+3,Lying down,chest_noise,6,3,3,3,0.975
+3,Lying down,chest_noise,7,3,3,3,0.975
+3,Lying down,chest_noise,8,3,3,3,0.975
+3,Lying down,chest_noise,9,3,3,3,0.975
+3,Lying down,chest_noise,10,3,3,3,0.975
+3,Lying down,chest_noise,11,3,3,3,0.975
+3,Lying down,dual_dropout,2,3,3,3,0.9860468850353243
+3,Lying down,dual_dropout,3,3,3,3,0.9860468850353243
+3,Lying down,dual_dropout,4,3,3,3,0.9777135517019909
+3,Lying down,dual_dropout,5,3,3,3,0.9693802183686576
+3,Lying down,dual_dropout,6,3,3,3,0.9777135517019909
+3,Lying down,dual_dropout,7,3,3,3,0.9777135517019909
+3,Lying down,dual_dropout,8,3,3,3,0.9693802183686576
+3,Lying down,dual_dropout,9,3,3,3,0.9693802183686576
+3,Lying down,dual_dropout,10,3,3,3,0.9777135517019909
+3,Lying down,dual_dropout,11,3,3,3,0.9860468850353243
+4,Walking,wrist_dropout,2,4,2,4,0.5858736485823922
+4,Walking,wrist_dropout,3,5,2,5,0.5073996740318854
+4,Walking,wrist_dropout,4,4,2,4,0.7772341176314578
+4,Walking,wrist_dropout,5,4,2,4,0.7814064073300633
+4,Walking,wrist_dropout,6,4,2,4,0.7394635953631009
+4,Walking,wrist_dropout,7,4,2,4,0.7920661298795928
+4,Walking,wrist_dropout,8,4,2,4,0.7439007842981245
+4,Walking,wrist_dropout,9,4,2,4,0.7668648955580682
+4,Walking,wrist_dropout,10,4,2,4,0.6750416569864993
+4,Walking,wrist_dropout,11,4,2,4,0.6611521243712981
+4,Walking,ankle_stuck,2,4,7,8,0.5089334221472148
+4,Walking,ankle_stuck,3,5,7,8,0.4580552737815474
+4,Walking,ankle_stuck,4,4,7,8,0.45390156219630934
+4,Walking,ankle_stuck,5,4,7,8,0.5070840563189962
+4,Walking,ankle_stuck,6,4,7,8,0.49816461383923843
+4,Walking,ankle_stuck,7,4,7,5,0.6626170537005106
+4,Walking,ankle_stuck,8,4,7,8,0.44040426265013666
+4,Walking,ankle_stuck,9,4,7,8,0.46612379567421863
+4,Walking,ankle_stuck,10,4,7,8,0.4708114651965991
+4,Walking,ankle_stuck,11,4,7,8,0.48920416759910784
+4,Walking,chest_noise,2,4,4,4,0.7538728355665875
+4,Walking,chest_noise,3,5,5,5,0.5865597716720543
+4,Walking,chest_noise,4,4,4,4,0.8514123030764841
+4,Walking,chest_noise,5,4,4,4,0.8262153641949651
+4,Walking,chest_noise,6,4,4,4,0.7790327630398128
+4,Walking,chest_noise,7,4,4,4,0.8814871029834731
+4,Walking,chest_noise,8,4,4,4,0.90838982277665
+4,Walking,chest_noise,9,4,4,4,0.8282470528561892
+4,Walking,chest_noise,10,4,4,4,0.8235679807233143
+4,Walking,chest_noise,11,4,4,4,0.7220811447062657
+4,Walking,dual_dropout,2,4,2,4,0.7584693391805089
+4,Walking,dual_dropout,3,5,2,5,0.5028767602787627
+4,Walking,dual_dropout,4,4,2,4,0.8164747549165701
+4,Walking,dual_dropout,5,4,2,4,0.8374912138566801
+4,Walking,dual_dropout,6,4,2,4,0.779273183225025
+4,Walking,dual_dropout,7,4,2,4,0.8276070704381986
+4,Walking,dual_dropout,8,4,2,4,0.8291638889674329
+4,Walking,dual_dropout,9,4,2,4,0.7812890438621045
+4,Walking,dual_dropout,10,4,2,4,0.7891155947611684
+4,Walking,dual_dropout,11,4,2,4,0.6876458854064086
+5,Climbing stairs,wrist_dropout,2,5,2,5,0.6190696003697111
+5,Climbing stairs,wrist_dropout,3,5,2,5,0.5686025412593552
+5,Climbing stairs,wrist_dropout,4,5,2,5,0.5937389593404959
+5,Climbing stairs,wrist_dropout,5,5,2,5,0.6304150276962325
+5,Climbing stairs,wrist_dropout,6,5,2,5,0.5562520462021242
+5,Climbing stairs,wrist_dropout,7,5,2,5,0.653379305481248
+5,Climbing stairs,wrist_dropout,8,5,2,5,0.5400595616801908
+5,Climbing stairs,wrist_dropout,9,5,2,5,0.7010991046647634
+5,Climbing stairs,wrist_dropout,10,5,2,5,0.5726042758353397
+5,Climbing stairs,wrist_dropout,11,5,2,5,0.6104703944992156
+5,Climbing stairs,ankle_stuck,2,5,7,5,0.4617271510396226
+5,Climbing stairs,ankle_stuck,3,5,7,5,0.5364735122296778
+5,Climbing stairs,ankle_stuck,4,5,7,5,0.4829075568025051
+5,Climbing stairs,ankle_stuck,5,5,7,5,0.4617053555285101
+5,Climbing stairs,ankle_stuck,6,5,7,8,0.43956301797478065
+5,Climbing stairs,ankle_stuck,7,5,7,5,0.5240794318039154
+5,Climbing stairs,ankle_stuck,8,5,7,8,0.44711766497371325
+5,Climbing stairs,ankle_stuck,9,5,7,8,0.42567865084929674
+5,Climbing stairs,ankle_stuck,10,5,7,8,0.43062225246020175
+5,Climbing stairs,ankle_stuck,11,5,7,5,0.42448611260040736
+5,Climbing stairs,chest_noise,2,5,5,5,0.6664526160591046
+5,Climbing stairs,chest_noise,3,5,5,5,0.7320629817000314
+5,Climbing stairs,chest_noise,4,5,5,5,0.7084519477310226
+5,Climbing stairs,chest_noise,5,5,5,5,0.7578285953879937
+5,Climbing stairs,chest_noise,6,5,5,5,0.7346975428800806
+5,Climbing stairs,chest_noise,7,5,5,5,0.6755988094414765
+5,Climbing stairs,chest_noise,8,5,5,5,0.6999501848772975
+5,Climbing stairs,chest_noise,9,5,5,5,0.6928788868067637
+5,Climbing stairs,chest_noise,10,5,5,5,0.7093926492970548
+5,Climbing stairs,chest_noise,11,5,5,5,0.6478290014614588
+5,Climbing stairs,dual_dropout,2,5,2,5,0.4682003341058641
+5,Climbing stairs,dual_dropout,3,5,2,5,0.45486904487433166
+5,Climbing stairs,dual_dropout,4,5,2,5,0.40058655836945045
+5,Climbing stairs,dual_dropout,5,5,2,5,0.41976833758336196
+5,Climbing stairs,dual_dropout,6,5,2,2,0.35565750091012965
+5,Climbing stairs,dual_dropout,7,5,2,5,0.4003481226674098
+5,Climbing stairs,dual_dropout,8,5,2,5,0.5172007489469803
+5,Climbing stairs,dual_dropout,9,5,2,5,0.41153568854507216
+5,Climbing stairs,dual_dropout,10,5,2,5,0.414331539328044
+5,Climbing stairs,dual_dropout,11,5,2,5,0.3583890428565738
+6,Waist bends,wrist_dropout,2,6,2,6,0.4834520000532825
+6,Waist bends,wrist_dropout,3,6,2,6,0.41869450741698266
+6,Waist bends,wrist_dropout,4,6,2,6,0.4890983653960223
+6,Waist bends,wrist_dropout,5,6,2,6,0.5029367794692875
+6,Waist bends,wrist_dropout,6,6,2,6,0.4846599961452318
+6,Waist bends,wrist_dropout,7,6,2,6,0.41422661918235
+6,Waist bends,wrist_dropout,8,6,2,6,0.5007479488468997
+6,Waist bends,wrist_dropout,9,6,2,6,0.5066068386451864
+6,Waist bends,wrist_dropout,10,6,2,6,0.4086021486628777
+6,Waist bends,wrist_dropout,11,6,2,6,0.5207106433785571
+6,Waist bends,ankle_stuck,2,6,6,6,0.6279033864834499
+6,Waist bends,ankle_stuck,3,6,7,6,0.42759954733610267
+6,Waist bends,ankle_stuck,4,6,6,6,0.6134707081190408
+6,Waist bends,ankle_stuck,5,6,6,6,0.4831599560134198
+6,Waist bends,ankle_stuck,6,6,6,6,0.6803549750823171
+6,Waist bends,ankle_stuck,7,6,6,6,0.5953190648093011
+6,Waist bends,ankle_stuck,8,6,6,6,0.6637165299266943
+6,Waist bends,ankle_stuck,9,6,6,6,0.5867895702527846
+6,Waist bends,ankle_stuck,10,6,7,6,0.6456533054743397
+6,Waist bends,ankle_stuck,11,6,6,6,0.6150255996742243
+6,Waist bends,chest_noise,2,6,6,6,0.5878204633941647
+6,Waist bends,chest_noise,3,6,6,6,0.6411487475010076
+6,Waist bends,chest_noise,4,6,6,6,0.5019326234531706
+6,Waist bends,chest_noise,5,6,6,6,0.7052617635580756
+6,Waist bends,chest_noise,6,6,6,6,0.5636705094878252
+6,Waist bends,chest_noise,7,6,6,6,0.4677907145187911
+6,Waist bends,chest_noise,8,6,6,6,0.6027038494757542
+6,Waist bends,chest_noise,9,6,6,6,0.5106850036154872
+6,Waist bends,chest_noise,10,6,6,6,0.6769297819928405
+6,Waist bends,chest_noise,11,6,6,6,0.5551722590615865
+6,Waist bends,dual_dropout,2,6,2,2,0.5428148041353578
+6,Waist bends,dual_dropout,3,6,2,2,0.5567883719507165
+6,Waist bends,dual_dropout,4,6,2,2,0.5569867786576508
+6,Waist bends,dual_dropout,5,6,2,2,0.5611414029351074
+6,Waist bends,dual_dropout,6,6,2,2,0.5609070078777098
+6,Waist bends,dual_dropout,7,6,2,2,0.5569867786576508
+6,Waist bends,dual_dropout,8,6,2,2,0.583788180886344
+6,Waist bends,dual_dropout,9,6,2,2,0.5362751927751186
+6,Waist bends,dual_dropout,10,6,2,2,0.538551238243885
+6,Waist bends,dual_dropout,11,6,2,2,0.5653201119909841
+7,Arm elevation,wrist_dropout,2,7,2,2,0.38589691904328105
+7,Arm elevation,wrist_dropout,3,7,2,2,0.7858806172421218
+7,Arm elevation,wrist_dropout,4,7,2,2,0.7176746664143233
+7,Arm elevation,wrist_dropout,5,7,2,2,0.5099574249283358
+7,Arm elevation,wrist_dropout,6,7,2,2,0.7002084228728583
+7,Arm elevation,wrist_dropout,7,7,2,2,0.640164029214814
+7,Arm elevation,wrist_dropout,8,7,2,2,0.6263739676581049
+7,Arm elevation,wrist_dropout,9,7,2,2,0.43413192133226175
+7,Arm elevation,wrist_dropout,10,7,2,2,0.5406919234523121
+7,Arm elevation,wrist_dropout,11,7,2,2,0.5348578403893754
+7,Arm elevation,ankle_stuck,2,7,7,6,0.3557268040028891
+7,Arm elevation,ankle_stuck,3,7,7,6,0.3316951516812732
+7,Arm elevation,ankle_stuck,4,7,7,8,0.3100888313214636
+7,Arm elevation,ankle_stuck,5,7,7,6,0.36123212208579897
+7,Arm elevation,ankle_stuck,6,7,7,6,0.3323394305628156
+7,Arm elevation,ankle_stuck,7,7,7,8,0.3515692452942076
+7,Arm elevation,ankle_stuck,8,7,7,7,0.34657532613861936
+7,Arm elevation,ankle_stuck,9,7,7,6,0.35437608436467677
+7,Arm elevation,ankle_stuck,10,7,7,8,0.38852783138479724
+7,Arm elevation,ankle_stuck,11,7,7,7,0.35028257972712956
+7,Arm elevation,chest_noise,2,7,7,7,0.8744106608734818
+7,Arm elevation,chest_noise,3,7,7,7,0.8708412580127144
+7,Arm elevation,chest_noise,4,7,7,7,0.9013364938022408
+7,Arm elevation,chest_noise,5,7,7,7,0.7812126490823016
+7,Arm elevation,chest_noise,6,7,7,7,0.9158623924593159
+7,Arm elevation,chest_noise,7,7,7,7,0.8864676697110451
+7,Arm elevation,chest_noise,8,7,7,7,0.86137988585958
+7,Arm elevation,chest_noise,9,7,7,7,0.7960445421061519
+7,Arm elevation,chest_noise,10,7,7,7,0.865463302634759
+7,Arm elevation,chest_noise,11,7,7,7,0.9013364938022408
+7,Arm elevation,dual_dropout,2,7,2,2,0.6702441633365533
+7,Arm elevation,dual_dropout,3,7,2,2,0.6870297099992677
+7,Arm elevation,dual_dropout,4,7,2,2,0.6785774966698866
+7,Arm elevation,dual_dropout,5,7,2,2,0.6910895390590966
+7,Arm elevation,dual_dropout,6,7,2,2,0.652447425776187
+7,Arm elevation,dual_dropout,7,7,2,2,0.6660161964857543
+7,Arm elevation,dual_dropout,8,7,2,2,0.7011221886644667
+7,Arm elevation,dual_dropout,9,7,2,2,0.6661883161591593
+7,Arm elevation,dual_dropout,10,7,2,2,0.6660161964857543
+7,Arm elevation,dual_dropout,11,7,2,2,0.6607807591095204
+8,Crouching,wrist_dropout,2,8,2,2,0.29302123441153777
+8,Crouching,wrist_dropout,3,8,2,8,0.30149733116645305
+8,Crouching,wrist_dropout,4,8,2,8,0.27480456317727636
+8,Crouching,wrist_dropout,5,5,2,5,0.3848544095531506
+8,Crouching,wrist_dropout,6,8,2,2,0.2549895303034787
+8,Crouching,wrist_dropout,7,8,2,8,0.282140278757714
+8,Crouching,wrist_dropout,8,5,2,2,0.2838454452013444
+8,Crouching,wrist_dropout,9,5,2,5,0.40806311644372983
+8,Crouching,wrist_dropout,10,8,2,8,0.34886064623080376
+8,Crouching,wrist_dropout,11,8,2,2,0.29536856122582
+8,Crouching,ankle_stuck,2,8,7,8,0.38326808473535284
+8,Crouching,ankle_stuck,3,8,7,8,0.4635711987030607
+8,Crouching,ankle_stuck,4,8,7,5,0.4719468526857957
+8,Crouching,ankle_stuck,5,5,6,5,0.3804877410578706
+8,Crouching,ankle_stuck,6,8,7,8,0.43169104032543487
+8,Crouching,ankle_stuck,7,8,7,5,0.3578624995818328
+8,Crouching,ankle_stuck,8,5,7,8,0.3900814421608386
+8,Crouching,ankle_stuck,9,5,7,5,0.649970364067599
+8,Crouching,ankle_stuck,10,8,6,8,0.41562810086514523
+8,Crouching,ankle_stuck,11,8,7,8,0.36858277339609696
+8,Crouching,chest_noise,2,8,8,8,0.49627782962059225
+8,Crouching,chest_noise,3,8,8,8,0.524083439177289
+8,Crouching,chest_noise,4,8,8,8,0.48001517183303
+8,Crouching,chest_noise,5,5,8,8,0.5004589054879847
+8,Crouching,chest_noise,6,8,8,8,0.48981069416470463
+8,Crouching,chest_noise,7,8,8,8,0.5676819780133425
+8,Crouching,chest_noise,8,5,5,5,0.5116001049440216
+8,Crouching,chest_noise,9,5,8,8,0.45883932365113383
+8,Crouching,chest_noise,10,8,8,8,0.5440501358622977
+8,Crouching,chest_noise,11,8,8,8,0.4457089630869626
+8,Crouching,dual_dropout,2,8,2,8,0.4106606851668426
+8,Crouching,dual_dropout,3,8,2,2,0.29780004404353716
+8,Crouching,dual_dropout,4,8,2,8,0.3421415464702365
+8,Crouching,dual_dropout,5,5,2,8,0.39032267608655674
+8,Crouching,dual_dropout,6,8,2,2,0.3158165237812086
+8,Crouching,dual_dropout,7,8,2,8,0.46395115058794795
+8,Crouching,dual_dropout,8,5,2,8,0.32892094526459814
+8,Crouching,dual_dropout,9,5,2,8,0.31874216436509545
+8,Crouching,dual_dropout,10,8,2,8,0.46538970785735945
+8,Crouching,dual_dropout,11,8,2,2,0.34225836264458687
+9,Cycling,wrist_dropout,2,9,2,2,0.43561987321931045
+9,Cycling,wrist_dropout,3,9,2,2,0.49003027247650643
+9,Cycling,wrist_dropout,4,9,2,2,0.319721308488737
+9,Cycling,wrist_dropout,5,9,2,8,0.37971655754305794
+9,Cycling,wrist_dropout,6,9,2,2,0.4606198732193105
+9,Cycling,wrist_dropout,7,9,2,8,0.29941548637676935
+9,Cycling,wrist_dropout,8,9,2,8,0.3061954224723881
+9,Cycling,wrist_dropout,9,9,2,2,0.40345685814444027
+9,Cycling,wrist_dropout,10,9,2,2,0.34244565995013926
+9,Cycling,wrist_dropout,11,9,2,8,0.3080092658083647
+9,Cycling,ankle_stuck,2,9,7,9,0.4596235849249423
+9,Cycling,ankle_stuck,3,9,7,8,0.3162889340327168
+9,Cycling,ankle_stuck,4,9,7,9,0.38333333333333336
+9,Cycling,ankle_stuck,5,9,7,9,0.4416077485835381
+9,Cycling,ankle_stuck,6,9,7,9,0.28060714581078344
+9,Cycling,ankle_stuck,7,9,7,9,0.36519022628055997
+9,Cycling,ankle_stuck,8,9,7,9,0.5400948056713054
+9,Cycling,ankle_stuck,9,9,7,9,0.4569706455687604
+9,Cycling,ankle_stuck,10,9,7,6,0.2944715609762859
+9,Cycling,ankle_stuck,11,9,7,9,0.2778784020626222
+9,Cycling,chest_noise,2,9,9,9,0.6506329854364594
+9,Cycling,chest_noise,3,9,9,9,0.4563448689784461
+9,Cycling,chest_noise,4,9,9,9,0.6888188263491944
+9,Cycling,chest_noise,5,9,9,9,0.7116808377870059
+9,Cycling,chest_noise,6,9,9,9,0.5761084301454606
+9,Cycling,chest_noise,7,9,9,9,0.7871309600181369
+9,Cycling,chest_noise,8,9,9,9,0.8324144866022051
+9,Cycling,chest_noise,9,9,9,9,0.8664350238045819
+9,Cycling,chest_noise,10,9,9,9,0.7577885563900189
+9,Cycling,chest_noise,11,9,9,9,0.5896931653891453
+9,Cycling,dual_dropout,2,9,2,2,0.41210747515184515
+9,Cycling,dual_dropout,3,9,2,2,0.6357845144769672
+9,Cycling,dual_dropout,4,9,2,2,0.39506441256352676
+9,Cycling,dual_dropout,5,9,2,2,0.4204408084851785
+9,Cycling,dual_dropout,6,9,2,2,0.47192290796215736
+9,Cycling,dual_dropout,7,9,2,2,0.4299428189325408
+9,Cycling,dual_dropout,8,9,2,2,0.41770422991443656
+9,Cycling,dual_dropout,9,9,2,2,0.413172838661319
+9,Cycling,dual_dropout,10,9,2,2,0.35699539913204814
+9,Cycling,dual_dropout,11,9,2,2,0.6397051131915686
+10,Jogging,wrist_dropout,2,10,10,10,0.7614318885819169
+10,Jogging,wrist_dropout,3,10,10,10,0.7474214542376802
+10,Jogging,wrist_dropout,4,10,10,10,0.5662303670359956
+10,Jogging,wrist_dropout,5,10,2,10,0.43511542466607595
+10,Jogging,wrist_dropout,6,10,10,10,0.6978207192073763
+10,Jogging,wrist_dropout,7,10,10,10,0.642764312010966
+10,Jogging,wrist_dropout,8,10,2,10,0.35177951608720975
+10,Jogging,wrist_dropout,9,10,2,10,0.5331278595220242
+10,Jogging,wrist_dropout,10,10,10,10,0.731262170262212
+10,Jogging,wrist_dropout,11,10,10,10,0.7410368230697968
+10,Jogging,ankle_stuck,2,10,12,10,0.34041643700917734
+10,Jogging,ankle_stuck,3,10,10,10,0.3720179492519932
+10,Jogging,ankle_stuck,4,10,12,12,0.301266507047426
+10,Jogging,ankle_stuck,5,10,7,12,0.262359641142296
+10,Jogging,ankle_stuck,6,10,7,10,0.275678809225738
+10,Jogging,ankle_stuck,7,10,12,10,0.33964891431397515
+10,Jogging,ankle_stuck,8,10,7,5,0.42655242227646994
+10,Jogging,ankle_stuck,9,10,7,5,0.26172522770313666
+10,Jogging,ankle_stuck,10,10,12,10,0.3223002991386325
+10,Jogging,ankle_stuck,11,10,12,10,0.33821667443000775
+10,Jogging,chest_noise,2,10,4,10,0.3999644291611521
+10,Jogging,chest_noise,3,10,4,10,0.2994585061878741
+10,Jogging,chest_noise,4,10,4,4,0.3175837269271419
+10,Jogging,chest_noise,5,10,4,4,0.4141390604767441
+10,Jogging,chest_noise,6,10,10,10,0.39054422835187874
+10,Jogging,chest_noise,7,10,4,4,0.2801329264783094
+10,Jogging,chest_noise,8,10,4,4,0.4614651353848776
+10,Jogging,chest_noise,9,10,4,4,0.35799715343327887
+10,Jogging,chest_noise,10,10,4,4,0.3397904632293173
+10,Jogging,chest_noise,11,10,4,10,0.33328993303676585
+10,Jogging,dual_dropout,2,10,2,4,0.42767250332447176
+10,Jogging,dual_dropout,3,10,2,4,0.45553789487787283
+10,Jogging,dual_dropout,4,10,2,4,0.5304096650937258
+10,Jogging,dual_dropout,5,10,2,4,0.5548137277385123
+10,Jogging,dual_dropout,6,10,2,4,0.4941484654679362
+10,Jogging,dual_dropout,7,10,2,4,0.5504438505279095
+10,Jogging,dual_dropout,8,10,2,4,0.5200006757517356
+10,Jogging,dual_dropout,9,10,2,4,0.4543074441294273
+10,Jogging,dual_dropout,10,10,2,4,0.5056464537256908
+10,Jogging,dual_dropout,11,10,2,4,0.5379932322221845
+11,Running,wrist_dropout,2,11,2,4,0.37334435985804854
+11,Running,wrist_dropout,3,11,11,11,0.5326356261644067
+11,Running,wrist_dropout,4,11,2,4,0.43758746621771455
+11,Running,wrist_dropout,5,11,2,-1,0.0
+11,Running,wrist_dropout,6,11,2,-1,0.0
+11,Running,wrist_dropout,7,11,2,4,0.5404539395627285
+11,Running,wrist_dropout,8,11,2,-1,0.0
+11,Running,wrist_dropout,9,11,11,11,0.5735242195672704
+11,Running,wrist_dropout,10,11,11,11,0.5657158114786236
+11,Running,wrist_dropout,11,11,2,10,0.3349325929528975
+11,Running,ankle_stuck,2,11,7,5,0.33815842169888105
+11,Running,ankle_stuck,3,11,12,10,0.26000292083776577
+11,Running,ankle_stuck,4,11,7,5,0.31231976852681353
+11,Running,ankle_stuck,5,11,12,10,0.31665901706074756
+11,Running,ankle_stuck,6,11,7,9,0.32733963330335475
+11,Running,ankle_stuck,7,11,7,9,0.25932243842339997
+11,Running,ankle_stuck,8,11,12,10,0.30397833273480546
+11,Running,ankle_stuck,9,11,10,10,0.36018878997575515
+11,Running,ankle_stuck,10,11,12,10,0.2953179444108983
+11,Running,ankle_stuck,11,11,12,10,0.2757758603569741
+11,Running,chest_noise,2,11,4,11,0.26866860981344504
+11,Running,chest_noise,3,11,4,11,0.2950527188051507
+11,Running,chest_noise,4,11,4,11,0.2545458310283134
+11,Running,chest_noise,5,11,7,5,0.3121929851300111
+11,Running,chest_noise,6,11,4,4,0.2949869186403261
+11,Running,chest_noise,7,11,4,11,0.25886704955457324
+11,Running,chest_noise,8,11,7,9,0.3523396333033547
+11,Running,chest_noise,9,11,4,4,0.27684789696685985
+11,Running,chest_noise,10,11,4,11,0.2644911909080042
+11,Running,chest_noise,11,11,7,9,0.31765577175673326
+11,Running,dual_dropout,2,11,2,4,0.37334435985804854
+11,Running,dual_dropout,3,11,2,4,0.443972431164384
+11,Running,dual_dropout,4,11,2,4,0.43758746621771455
+11,Running,dual_dropout,5,11,-1,-1,0.0
+11,Running,dual_dropout,6,11,2,-1,0.0
+11,Running,dual_dropout,7,11,2,4,0.5404539395627285
+11,Running,dual_dropout,8,11,-1,-1,0.0
+11,Running,dual_dropout,9,11,2,-1,0.0
+11,Running,dual_dropout,10,11,2,4,0.4481381148768767
+11,Running,dual_dropout,11,11,-1,-1,0.0
+12,Jumping,wrist_dropout,2,12,12,12,0.8425698917828082
+12,Jumping,wrist_dropout,3,12,12,12,0.8122966179704556
+12,Jumping,wrist_dropout,4,12,12,12,0.8885309214263373
+12,Jumping,wrist_dropout,5,12,12,12,0.8523121505831681
+12,Jumping,wrist_dropout,6,12,12,12,0.867961809444444
+12,Jumping,wrist_dropout,7,12,12,12,0.8333270309726143
+12,Jumping,wrist_dropout,8,12,12,12,0.8447359161738606
+12,Jumping,wrist_dropout,9,12,12,12,0.8095459915266979
+12,Jumping,wrist_dropout,10,12,12,12,0.8300971269782641
+12,Jumping,wrist_dropout,11,12,12,12,0.6982438814377369
+12,Jumping,ankle_stuck,2,12,12,12,0.37634814579309495
+12,Jumping,ankle_stuck,3,12,12,12,0.41168315252207555
+12,Jumping,ankle_stuck,4,12,12,12,0.42884092728809453
+12,Jumping,ankle_stuck,5,12,12,12,0.4242600998747515
+12,Jumping,ankle_stuck,6,12,12,12,0.4346319375516812
+12,Jumping,ankle_stuck,7,12,12,12,0.4315003744293845
+12,Jumping,ankle_stuck,8,12,12,12,0.38689697958736
+12,Jumping,ankle_stuck,9,12,12,12,0.3903133075837541
+12,Jumping,ankle_stuck,10,12,12,12,0.3742529693954415
+12,Jumping,ankle_stuck,11,12,12,12,0.3376132308740135
+12,Jumping,chest_noise,2,12,9,9,0.19167560823562418
+12,Jumping,chest_noise,3,12,4,4,0.26603672914704357
+12,Jumping,chest_noise,4,12,4,4,0.2771263021028078
+12,Jumping,chest_noise,5,12,4,4,0.30655447048946893
+12,Jumping,chest_noise,6,12,4,4,0.2660587948278323
+12,Jumping,chest_noise,7,12,4,4,0.29788162013681024
+12,Jumping,chest_noise,8,12,4,4,0.2732522057432717
+12,Jumping,chest_noise,9,12,4,4,0.30788087589583585
+12,Jumping,chest_noise,10,12,4,4,0.2913089378096811
+12,Jumping,chest_noise,11,12,4,4,0.2717416977189163
+12,Jumping,dual_dropout,2,12,2,4,0.3558578188111358
+12,Jumping,dual_dropout,3,12,2,4,0.45152030060340154
+12,Jumping,dual_dropout,4,12,2,4,0.4940141203273006
+12,Jumping,dual_dropout,5,12,2,4,0.49672224524468833
+12,Jumping,dual_dropout,6,12,2,4,0.5076690031093729
+12,Jumping,dual_dropout,7,12,2,4,0.4996880203120374
+12,Jumping,dual_dropout,8,12,2,4,0.48055017047474713
+12,Jumping,dual_dropout,9,12,2,4,0.5348403146187419
+12,Jumping,dual_dropout,10,12,2,4,0.49312535431011634
+12,Jumping,dual_dropout,11,12,2,4,0.4851144472247449

@@ -1,0 +1,2 @@
+device_windows,precision,recall,f1_score,true_negatives,false_positives,false_negatives,true_positives
+10080,0.9901768172888016,1.0,0.9950641658440277,8044,20,0,2016
